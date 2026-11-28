@@ -875,3 +875,16 @@ button:focus-visible { outline: 3px solid rgba(139, 30, 63, 0.35); outline-offse
     content: url("mingshuang-li-cutout.webp");
   }
 }
+
+/* Separate the two developing research directions within their shared card. */
+#research .growing-research .research-subarea + .research-subarea {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+#research .growing-research .research-subarea h3 {
+  margin-top: 0;
+}
+#research .growing-research .research-subarea p {
+  margin-bottom: 0;
+}
