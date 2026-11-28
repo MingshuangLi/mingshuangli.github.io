@@ -878,8 +878,8 @@ button:focus-visible { outline: 3px solid rgba(139, 30, 63, 0.35); outline-offse
 
 /* Separate the two developing research directions within their shared card. */
 #research .growing-research .research-subarea + .research-subarea {
-  margin-top: 1.5rem;
-  padding-top: 1.5rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
   border-top: 1px solid var(--line);
 }
 #research .growing-research .research-subarea h3 {
