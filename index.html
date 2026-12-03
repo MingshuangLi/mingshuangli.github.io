@@ -1515,13 +1515,32 @@ footer .office-address {
 }
 </script>
 <style>
-#clinical .placement-list { margin-top: 1.25rem; }
-#clinical .placement-list article { grid-template-columns: minmax(11rem, 23%) minmax(0, 1fr); gap: 1.25rem; padding: 1rem 0; }
-#clinical .placement-list article > span { font-family: inherit; font-size: .94rem; }
-#clinical .placement-list h4 { margin: 0; font: inherit; font-weight: 700; color: var(--ink); }
-#clinical .placement-list .placement-meta { margin: .1rem 0 .25rem; font-size: .92rem; }
-@media (max-width: 700px) {
-  #clinical .placement-list article { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+#clinical .clinical-placement { margin-top: 2rem; }
+#clinical .clinical-placement .clinical-subsection-title {
+  padding-left: .7rem;
+  border-left: 3px solid var(--accent);
+  line-height: 1.4;
+}
+#clinical .placement-list { margin-top: 1rem; }
+#clinical .placement-list article {
+  grid-template-columns: minmax(14rem, 25%) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  padding: 1.15rem 0;
+}
+#clinical .placement-list article > span {
+  font-family: inherit;
+  font-size: .94rem;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+#clinical .placement-list article > div { min-width: 0; }
+#clinical .placement-list h4 { margin: 0; font: inherit; font-weight: 700; line-height: 1.4; color: var(--ink); }
+#clinical .placement-list .placement-meta { margin: .25rem 0 .55rem; font-size: .92rem; }
+#clinical .placement-list .placement-meta + p { margin-top: 0; }
+@media (max-width: 760px) {
+  #clinical .clinical-placement { margin-top: 1.6rem; }
+  #clinical .placement-list article { grid-template-columns: minmax(0, 1fr); gap: .4rem; padding: 1rem 0; }
 }
 </style>
 </head>
@@ -1770,7 +1789,7 @@ footer .office-address {
 </article>
 </div>
 </div>
-<div class="clinical-subsection">
+<div class="clinical-subsection clinical-placement">
 <h3 class="clinical-subsection-title">Clinical Supervision</h3>
 <div class="timeline placement-list">
 <article>
@@ -1779,8 +1798,8 @@ footer .office-address {
 </article>
 </div>
 </div>
-<div class="clinical-subsection">
-<h3 class="clinical-subsection-title">Clinical Experience</h3>
+<div class="clinical-subsection clinical-placement">
+<h3 class="clinical-subsection-title">Clinical Training and Practice</h3>
 <div class="tag-list">
 <span>Adult and pediatric hearing evaluation</span>
 <span>Hearing aids and real-ear verification</span>
