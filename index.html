@@ -1514,6 +1514,21 @@ footer .office-address {
   }
 }
 </script>
+<style>
+#clinical .clinical-placements { margin-top: 1rem; }
+#clinical .clinical-placements summary { width: fit-content; max-width: 100%; padding: .45rem 0; cursor: pointer; color: var(--accent); font-weight: 650; }
+#clinical .clinical-placements summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#clinical .clinical-placements dl { margin: .4rem 0 0; }
+#clinical .clinical-placements dl > div { display: grid; grid-template-columns: 11rem minmax(0,1fr); column-gap: 1.2rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+#clinical .clinical-placements dt { grid-column: 2; font-weight: 700; }
+#clinical .clinical-placements dd { grid-column: 2; margin: 0; color: var(--muted); }
+#clinical .clinical-placements .placement-dates { grid-column: 1; grid-row: 1 / 4; color: var(--accent); font-size: .93rem; }
+#clinical .placement-meta { font-size: .9rem; }
+@media (max-width: 650px) {
+  #clinical .clinical-placements dl > div { display: block; }
+  #clinical .clinical-placements .placement-work { margin-top: .25rem; }
+}
+</style>
 </head>
 <body class="page-editorial page-en">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1771,11 +1786,45 @@ footer .office-address {
 <span>Rotary chair testing</span>
 <span>Cochlear implant candidacy</span>
 </div>
-<p class="note">Clinical training experience includes Baylor Scott &amp; White Medical Center, the UT Speech &amp; Hearing Center, Austin ENT Associates, Texas School for the Blind and Visually Impaired, and Sonova Group.</p>
+<details class="clinical-placements">
+<summary>Clinical training sites and dates (2017–2021)</summary>
+<dl>
+<div>
+<dt>Baylor Scott &amp; White Medical Center</dt>
+<dd class="placement-meta">Externship · Round Rock, TX</dd>
+<dd class="placement-dates">Feb–Apr 2020<br/>Aug 2020–Aug 2021</dd>
+<dd class="placement-work">Adult and pediatric hearing evaluations, hearing aid fittings and follow-up, OAE and VNG testing, BPPV treatment, and cochlear implant candidacy evaluations.</dd>
+</div>
+<div>
+<dt>UT Speech &amp; Hearing Center</dt>
+<dd class="placement-meta">Internship · Austin, TX</dd>
+<dd class="placement-dates">Jan–Dec 2018<br/>Apr–Aug 2020</dd>
+<dd class="placement-work">Hearing evaluations, earmold impressions, hearing aid fittings and real-ear verification, and OAE and ABR testing.</dd>
+</div>
+<div>
+<dt>Sonova Group</dt>
+<dd class="placement-meta">Internship</dd>
+<dd class="placement-dates">May–Aug 2019</dd>
+<dd class="placement-work">Hearing evaluations, earmold impressions, hearing aid fittings and follow-up, and electroacoustic analysis of hearing aids.</dd>
+</div>
+<div>
+<dt>Austin ENT Associates</dt>
+<dd class="placement-meta">Internship · Round Rock, TX</dd>
+<dd class="placement-dates">Jan–May 2019</dd>
+<dd class="placement-work">Adult and pediatric hearing evaluations, including visual reinforcement and conditioned play audiometry, plus hearing aid fittings and follow-up.</dd>
+</div>
+<div>
+<dt>Texas School for the Blind and Visually Impaired</dt>
+<dd class="placement-meta">Internship · Austin, TX</dd>
+<dd class="placement-dates">Sep–Dec 2017</dd>
+<dd class="placement-work">Hearing screenings, hearing evaluations, and hearing aid checks.</dd>
+</div>
+</dl>
+</details>
 </div>
 <div class="clinical-subsection">
 <h3 class="clinical-subsection-title">Clinical Supervision</h3>
-<p class="note">At CSUN, he provides clinical supervision in hearing assessment, electrophysiology, vestibular evaluation, and related audiology services at the Language, Speech, and Hearing Center.</p>
+<p class="note">Since June 2022, Dr. Li has supervised Au.D. students at the CSUN Language, Speech, and Hearing Center in Northridge, CA. Students gain experience in adult and pediatric hearing assessment, OAE, ABR, and ASSR testing, and vestibular evaluation with VNG, cVEMP, oVEMP, and rotary chair testing.</p>
 </div>
 </section>
 <section class="section muted" id="service">
